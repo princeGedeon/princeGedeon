@@ -1,13 +1,6 @@
 <p align="center">
   <a href="https://princegedeon.github.io/"><img src="assets/hero.svg" width="1200" alt="Prince Gédéon GUEDJE. AI and robotics. Learning to navigate around people." /></a>
 </p>
-
-<p align="center">
-  <b>PhD Student in AI &amp; Robotics</b><br />
-  <a href="https://univ-cotedazur.fr/">Université Côte d’Azur</a> · <a href="https://team.inria.fr/acentauri/">ACENTAURI · Inria Côte d’Azur</a><br />
-  Sophia Antipolis – Nice, France
-</p>
-
 <p align="center">
   <a href="https://princegedeon.github.io/">Portfolio</a> &nbsp; / &nbsp;
   <a href="https://princegedeon.github.io/research/">Research</a> &nbsp; / &nbsp;
