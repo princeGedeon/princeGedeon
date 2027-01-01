@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://princegedeon.github.io/"><img src="assets/hero.svg" width="1200" alt="Prince Gédéon GUEDJE. AI and robotics. Learning to navigate around people." /></a>
+  <a href="https://princegedeon.github.io/"><img src="source/hero.svg" width="1200" alt="Prince Gédéon GUEDJE. AI and robotics. Learning to navigate around people." /></a>
 </p>
 
 <p align="center">
